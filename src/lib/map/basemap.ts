@@ -34,22 +34,23 @@ export const THEATRE_BOUNDS: [[number, number], [number, number]] = [
 const MAPTILER_KEY = import.meta.env.VITE_MAPTILER_KEY as string | undefined;
 
 /**
- * Dark Matter raster tiles, without labels: the app draws its own 1989 names on
- * top, so modern ones ("Germany", "Ukraine") would contradict the overlay.
- * MapTiler is used when a key is configured, CARTO's keyless tiles otherwise.
+ * Dark raster tiles without labels: the app draws its own 1989 names on top,
+ * so modern ones ("Germany", "Ukraine") would contradict the overlay.
+ * MapTiler (Dark Matter–style "dataviz-dark") when a key is configured;
+ * otherwise Esri's keyless World Dark Gray Base. CARTO's dark_nolabels is not
+ * used: it now serves "API KEY REQUIRED" watermark tiles to unknown origins.
  */
 const TILES = MAPTILER_KEY
   ? {
       url: `https://api.maptiler.com/maps/dataviz-dark/{z}/{x}/{y}.png?key=${MAPTILER_KEY}`,
       attribution:
         '<a href="https://www.maptiler.com/copyright/" target="_blank" rel="noopener">© MapTiler</a> <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>',
-      subdomains: [] as string[],
+      maxNativeZoom: 19,
     }
   : {
-      url: "https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png",
-      attribution:
-        '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> <a href="https://carto.com/attributions" target="_blank" rel="noopener">© CARTO</a>',
-      subdomains: ["a", "b", "c", "d"],
+      url: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+      attribution: "Tiles © Esri — Esri, HERE, Garmin, © OpenStreetMap contributors",
+      maxNativeZoom: 16,
     };
 
 /** Minimum km² of a state's main part for its name to show at a zoom level. */
@@ -62,7 +63,7 @@ function labelThreshold(zoom: number): number {
 }
 
 /**
- * Adds the Dark Matter tiles plus the 1989 overlay: bloc-tinted states, the
+ * Adds the dark tiles plus the 1989 overlay: bloc-tinted states, the
  * FRG/GDR split, shelf depths, rivers, lakes and urban areas. The vector
  * layers are drawn even if tiles fail to load, so the map never goes blank.
  * Colours live in CSS (`.bm-*` classes), not here.
@@ -77,7 +78,7 @@ export async function addBasemap(L: LeafletNS, map: LeafletMap): Promise<void> {
 
   L.tileLayer(TILES.url, {
     attribution: TILES.attribution,
-    subdomains: TILES.subdomains.length ? TILES.subdomains : "abc",
+    maxNativeZoom: TILES.maxNativeZoom,
     maxZoom: 19,
     detectRetina: false,
     className: "bm-tiles",
