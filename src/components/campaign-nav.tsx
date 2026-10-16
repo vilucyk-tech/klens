@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-type Campaign = "iceland" | "front";
+export type Campaign = "iceland" | "front";
 
 const items: Array<{ id: Campaign; to: "/" | "/iceland"; label: string }> = [
   { id: "iceland", to: "/iceland", label: "Ісландія" },

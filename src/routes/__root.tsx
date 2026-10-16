@@ -16,7 +16,7 @@ export const Route = createRootRoute({
         content:
           "Дві карти за романом «Червоний шторм піднімається»: шлях лейтенанта Едвардса Ісландією і наступ Радянської армії у ФРН.",
       },
-      { name: "theme-color", content: "#e7e0d1" },
+      { name: "theme-color", content: "#101315" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
