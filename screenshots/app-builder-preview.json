@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Наступ у ФРН — Червоний шторм",
+      "hasCanvas": false,
+      "bodyTextLen": 1930,
+      "bodyTextHash": "10ce937a3c401a977f28e95c06d4dd7a8d0c676bc336d06da0fdba5f3c5b8e87",
+      "bodyTextPrefix": "ЗАХІДНИЙ ФРОНТ Наступ у ФРН Ісландія ФРН 11 кроків · від кордону",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Наступ у ФРН — Червоний шторм",
+      "hasCanvas": false,
+      "bodyTextLen": 1930,
+      "bodyTextHash": "10ce937a3c401a977f28e95c06d4dd7a8d0c676bc336d06da0fdba5f3c5b8e87",
+      "bodyTextPrefix": "ЗАХІДНИЙ ФРОНТ Наступ у ФРН Ісландія ФРН 11 кроків · від кордону",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
