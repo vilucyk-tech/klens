@@ -31,7 +31,7 @@ export function addEvents(L: LeafletNS, map: LeafletMap, events: MapEvent[]) {
         `<strong>${esc(e.name)}</strong><p>${esc(e.note)}</p>${
           e.approx ? '<p class="ev-approx">Місце умовне: книга не дає точки.</p>' : ""
         }`,
-        { className: "force-popup", maxWidth: 300 },
+        { className: "force-popup", maxWidth: 300, autoPanPaddingTopLeft: [16, 96] },
       );
   }
 }
