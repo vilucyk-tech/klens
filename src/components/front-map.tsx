@@ -205,6 +205,7 @@ function paintForces(L: LeafletNS, zoom: number, group: LayerGroup | undefined, 
       .bindPopup(`<strong>${esc(unit.title)}</strong><p>${esc(unit.body)}</p>`, {
         className: "force-popup",
         maxWidth: 280,
+        autoPanPaddingTopLeft: [16, 96],
       });
   });
 }
