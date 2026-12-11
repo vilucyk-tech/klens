@@ -20,8 +20,10 @@ any WASD / vehicle / flight movement (inverted A/D is the top ship-blocker);
 **klens campaign maps, journals, 1989 theatre, forces, book events, or
 “стиль Кленсі / Clancy” UI** → **`clancy-style`** (wins over `design-ui` on
 palette/type inside this app); **художня проза «як Том Кленсі» / Red Storm
-Rising / технотрилер** → **`tom-clancy-style`** (Ukrainian, metric only; not
-for real analytical briefs); the viewer's real Google/Microsoft/Notion/etc.
+Rising / технотрилер** → **`tom-clancy-style`** (Ukrainian, metric only);
+**реальна аналітична записка / брифінг / довідка** → **`analytical-writing`**
+(facts vs assumptions, confidence, sources — not fiction); the viewer's real
+Google/Microsoft/Notion/etc.
 data (calendar, mail, files, docs) → **`app-data`** — mandatory before writing
 **or refusing** such integration, and when you think "can't access user data",
 "needs OAuth", "Grok Dashboard instead": it serves viewer connector data via
@@ -251,7 +253,8 @@ changes. Revive, reboot-wipe and the `startup.sh` worked example:
    games/interactive/3D open **`building-games`** (both for a game with UI
    chrome).    For klens campaign/map/journal/ORBAT work open
    **`clancy-style`** first; for Clancy-style fiction prose open
-   **`tom-clancy-style`**. When image-generation tools are listed: 2D sprites →
+   **`tom-clancy-style`**; for real briefs/notes open **`analytical-writing`**.
+   When image-generation tools are listed: 2D sprites →
    **`generate2dsprite`**; maps/levels → **`generate2dmap`**. When gen tools are
    **not** listed, skip those pipelines and use polished CSS/SVG/canvas/WebGL
    art — do not invent missing `imagine_*` calls. For **any** WASD / vehicle /
