@@ -17,11 +17,13 @@ its `references/`) **before** you build or polish. Routing the triggers miss:
 DOM / overlay UI **including game chrome** → **`design-ui`**; game / canvas / 3D
 → **`building-games`**, both for a game with UI chrome; **`controls`** before
 any WASD / vehicle / flight movement (inverted A/D is the top ship-blocker);
-the viewer's real Google/Microsoft/Notion/etc. data (calendar, mail, files,
-docs) → **`app-data`** — mandatory before writing **or refusing** such
-integration, and when you think "can't access user data", "needs OAuth",
-"Grok Dashboard instead": it serves viewer connector data via the gate;
-**`neon`** / **`auth`** only per §0.5.
+**klens campaign maps, journals, 1989 theatre, forces, book events, or
+“стиль Кленсі / Clancy”** → **`clancy-style`** (wins over `design-ui` on
+palette/type inside this app); the viewer's real Google/Microsoft/Notion/etc.
+data (calendar, mail, files, docs) → **`app-data`** — mandatory before writing
+**or refusing** such integration, and when you think "can't access user data",
+"needs OAuth", "Grok Dashboard instead": it serves viewer connector data via
+the gate; **`neon`** / **`auth`** only per §0.5.
 
 **Only call `imagine_*` tools when they appear in your available tools list** —
 never invent tool calls. Without them ship art with **CSS, SVG, emoji, canvas
@@ -245,7 +247,8 @@ changes. Revive, reboot-wipe and the `startup.sh` worked example:
    scaffolding.
 2. **Consult the skill(s).** For interface surfaces open **`design-ui`**; for
    games/interactive/3D open **`building-games`** (both for a game with UI
-   chrome). When image-generation tools are listed: 2D sprites →
+   chrome). For klens campaign/map/journal/ORBAT work open
+   **`clancy-style`** first. When image-generation tools are listed: 2D sprites →
    **`generate2dsprite`**; maps/levels → **`generate2dmap`**. When gen tools are
    **not** listed, skip those pipelines and use polished CSS/SVG/canvas/WebGL
    art — do not invent missing `imagine_*` calls. For **any** WASD / vehicle /
