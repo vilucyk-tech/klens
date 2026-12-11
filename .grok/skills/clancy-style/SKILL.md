@@ -25,6 +25,10 @@ dashboard, not a fantasy war game, not neon cyberpunk.
 Pair with **`design-ui`** for general anti-slop and component craft. When they
 conflict on palette/type, **this skill wins** inside klens.
 
+For **Ukrainian techno-thriller prose** («напиши як Том Кленсі», сцена в стилі
+*Red Storm Rising*) open **`tom-clancy-style`** — that skill owns narration,
+metric units, and procedural voice; this one owns the app surface.
+
 ---
 
 ## 1. What it feels like
